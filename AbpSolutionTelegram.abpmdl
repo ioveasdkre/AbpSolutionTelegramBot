@@ -1,0 +1,101 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "AbpSolutionTelegram.Application": {
+      "path": "src/AbpSolutionTelegram.Application/AbpSolutionTelegram.Application.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.Application.Tests": {
+      "path": "test/AbpSolutionTelegram.Application.Tests/AbpSolutionTelegram.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "AbpSolutionTelegram.Domain.Shared": {
+      "path": "src/AbpSolutionTelegram.Domain.Shared/AbpSolutionTelegram.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.Application.Contracts": {
+      "path": "src/AbpSolutionTelegram.Application.Contracts/AbpSolutionTelegram.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.HttpApi": {
+      "path": "src/AbpSolutionTelegram.HttpApi/AbpSolutionTelegram.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.HttpApi.Client": {
+      "path": "src/AbpSolutionTelegram.HttpApi.Client/AbpSolutionTelegram.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.EntityFrameworkCore.Tests": {
+      "path": "test/AbpSolutionTelegram.EntityFrameworkCore.Tests/AbpSolutionTelegram.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "AbpSolutionTelegram.EntityFrameworkCore": {
+      "path": "src/AbpSolutionTelegram.EntityFrameworkCore/AbpSolutionTelegram.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.TestBase": {
+      "path": "test/AbpSolutionTelegram.TestBase/AbpSolutionTelegram.TestBase.abppkg",
+      "folder": "test"
+    },
+    "AbpSolutionTelegram.Domain.Tests": {
+      "path": "test/AbpSolutionTelegram.Domain.Tests/AbpSolutionTelegram.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "AbpSolutionTelegram.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/AbpSolutionTelegram.HttpApi.Client.ConsoleTestApp/AbpSolutionTelegram.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "AbpSolutionTelegram.DbMigrator": {
+      "path": "src/AbpSolutionTelegram.DbMigrator/AbpSolutionTelegram.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.HttpApi.Host": {
+      "path": "src/AbpSolutionTelegram.HttpApi.Host/AbpSolutionTelegram.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "AbpSolutionTelegram.Domain": {
+      "path": "src/AbpSolutionTelegram.Domain/AbpSolutionTelegram.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+﻿{
+  "applications": {
+    "AbpSolutionTelegram.HttpApi.Host": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44300",
+      "path": "../../../src/AbpSolutionTelegram.HttpApi.Host/AbpSolutionTelegram.HttpApi.Host.csproj",
+      "kubernetesService": ".*-httpapihost$",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "execution": {
+        "order": 4
+      }
+    }
+  },
+  "containers": {
+    "serviceName": "AbpSolutionTelegram-Containers",
+  }
+}
